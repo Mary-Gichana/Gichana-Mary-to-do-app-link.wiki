@@ -10,11 +10,13 @@ The app will have a simple looking UI design. The users will be able to add a ta
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.
 
 #Architectural Diagrams
-#Datadrivem model
-![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/DFD.png)
+
 
 #Use Case Diagram
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Use.png)
 
 #Flowchart
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Flowchart.png)
+
+#Data driven model
+

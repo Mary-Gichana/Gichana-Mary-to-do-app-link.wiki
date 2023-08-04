@@ -15,7 +15,7 @@ Disorganization : without a structured system, tasks may be scattered across var
  Task description 
  Delete any of the tasks from the list.
 
-****Risks ****
+**Risks**
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.
 
 #Architectural Diagrams

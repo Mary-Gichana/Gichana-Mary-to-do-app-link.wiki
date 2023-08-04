@@ -17,3 +17,4 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Use.png)
 
 #Flowchart
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Flowchart.png)

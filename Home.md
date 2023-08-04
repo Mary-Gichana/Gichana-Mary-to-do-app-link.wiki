@@ -14,3 +14,6 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/DFD.png)
 
 #Use Case Diagram
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Use.png)
+
+#Flowchart

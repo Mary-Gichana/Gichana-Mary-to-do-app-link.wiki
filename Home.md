@@ -10,6 +10,7 @@ The app will have a simple looking UI design. The users will be able to add a ta
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.
 
 #Architectural Diagrams
+
 #Class Diagram
 
 

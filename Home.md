@@ -8,3 +8,9 @@ Disorganization : without a structured system, tasks may be scattered across var
 The app will have a simple looking UI design. The users will be able to add a task, edit the task, provide the task description and also delete any of the tasks from the list.
 #Risks 
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.
+
+#Architectural Diagrams
+#Datadrivem model
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/DFD.png)
+
+#Use Case Diagram

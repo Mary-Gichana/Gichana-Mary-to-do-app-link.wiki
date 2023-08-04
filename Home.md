@@ -9,11 +9,11 @@ Disorganization : without a structured system, tasks may be scattered across var
 
 
 **Scope**
- Simple looking UI design. 
- Add a task
- Edit the task
- Task description 
- Delete any of the tasks from the list.
+ * Simple looking UI design. 
+ * Add a task
+ * Edit the task
+ * Task description 
+ * Delete any of the tasks from the list.
 
 **Risks**
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.

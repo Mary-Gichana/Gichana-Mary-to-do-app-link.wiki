@@ -19,4 +19,5 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Flowchart.png)
 
 #Data driven model
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/DFD.png)
 

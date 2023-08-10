@@ -11,8 +11,10 @@ Disorganization : without a structured system, tasks may be scattered across var
 **Scope**
  * Simple looking UI design. 
  * Add a task
+   -Task Title
+   -Due Date
+   -Task Description
  * Edit the task
- * Task description 
  * Delete any of the tasks from the list.
 
 **Risks**
@@ -22,7 +24,7 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 
 #Class Diagram
 
-![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/clss.png)
+
 
 #Use Case Diagram
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Use.png)

@@ -28,7 +28,7 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 
 #Flowchart
 ![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Flowchart.png)
-
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/Sequence.png)
 #Sequence Diagram
 
 

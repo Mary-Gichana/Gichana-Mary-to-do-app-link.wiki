@@ -23,7 +23,7 @@ Compatibility issues: Different browsers and devices might interpret JavaScript 
 #Architectural Diagrams
 
 #Class Diagram
-![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/classD.png)
+
 
 
 #Use Case Diagram

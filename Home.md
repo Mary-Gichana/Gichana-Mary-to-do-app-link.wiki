@@ -21,7 +21,7 @@ Disorganization : without a structured system, tasks may be scattered across var
 Compatibility issues: Different browsers and devices might interpret JavaScript code differently leading to inconsistencies or even non functionality in some cases.
 
 #Architectural Diagrams
-
+![](https://github.com/Mary-Gichana/Gichana-Mary-to-do-app-link/blob/main/ClassD.png)
 #Class Diagram
 
 
